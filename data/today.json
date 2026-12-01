@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "sites": [
     {
       "source": "material",
       "sourceName": "Material Design",
       "sourceUrl": "https://m3.material.io/",
-      "updatedAt": "2026-11-29T22:25:22.784Z",
+      "updatedAt": "2026-12-01T06:21:43.737Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -13,7 +13,7 @@
       "source": "microsoft",
       "sourceName": "Microsoft Design",
       "sourceUrl": "https://microsoft.design/",
-      "updatedAt": "2026-11-29T22:25:24.996Z",
+      "updatedAt": "2026-12-01T06:21:45.884Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -25,7 +25,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -38,7 +38,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -50,7 +50,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -63,7 +63,7 @@
             "AI",
             "生成式"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -75,7 +75,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -88,7 +88,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -100,7 +100,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -112,7 +112,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -124,7 +124,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         },
         {
@@ -137,7 +137,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:24.996Z",
+          "publishedAt": "2026-12-01T06:21:45.884Z",
           "publishedAtRelative": ""
         }
       ]
@@ -146,7 +146,7 @@
       "source": "google",
       "sourceName": "Google Design",
       "sourceUrl": "https://design.google/",
-      "updatedAt": "2026-11-29T22:25:27.123Z",
+      "updatedAt": "2026-12-01T06:21:48.032Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -159,7 +159,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:27.123Z",
+          "publishedAt": "2026-12-01T06:21:48.032Z",
           "publishedAtRelative": ""
         },
         {
@@ -172,7 +172,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:27.123Z",
+          "publishedAt": "2026-12-01T06:21:48.032Z",
           "publishedAtRelative": ""
         }
       ]
@@ -181,7 +181,7 @@
       "source": "figma",
       "sourceName": "Figma",
       "sourceUrl": "https://www.figma.com",
-      "updatedAt": "2026-11-29T22:25:29.604Z",
+      "updatedAt": "2026-12-01T06:21:50.816Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -194,7 +194,7 @@
             "AI",
             "设计系统"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -206,7 +206,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -219,7 +219,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -232,7 +232,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -245,7 +245,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -258,7 +258,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -271,7 +271,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -284,7 +284,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -297,7 +297,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         },
         {
@@ -310,7 +310,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:29.604Z",
+          "publishedAt": "2026-12-01T06:21:50.816Z",
           "publishedAtRelative": ""
         }
       ]
@@ -319,7 +319,7 @@
       "source": "anthropic",
       "sourceName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com",
-      "updatedAt": "2026-11-29T22:25:31.782Z",
+      "updatedAt": "2026-12-01T06:21:52.999Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -418,7 +418,7 @@
           "tags": [
             "Claude"
           ],
-          "publishedAt": "2026-11-29T22:25:31.782Z",
+          "publishedAt": "2026-12-01T06:21:52.999Z",
           "publishedAtRelative": ""
         },
         {
@@ -430,7 +430,7 @@
           "tags": [
             "Claude"
           ],
-          "publishedAt": "2026-11-29T22:25:31.782Z",
+          "publishedAt": "2026-12-01T06:21:52.999Z",
           "publishedAtRelative": ""
         },
         {
@@ -442,7 +442,7 @@
           "tags": [
             "Claude"
           ],
-          "publishedAt": "2026-11-29T22:25:31.782Z",
+          "publishedAt": "2026-12-01T06:21:52.999Z",
           "publishedAtRelative": ""
         }
       ]
@@ -451,11 +451,24 @@
       "source": "openai",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/zh-Hans-CN/",
-      "updatedAt": "2026-11-29T22:25:34.200Z",
+      "updatedAt": "2026-12-01T06:21:55.381Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "openai-001",
+          "title": "人类必须始终掌握未来公司2026年11月30日",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "thumbnail": "",
+          "summary": "公司2026年11月30日",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-11-29T16:00:00.000Z",
+          "publishedAtRelative": "1天前"
+        },
+        {
+          "id": "openai-002",
           "title": "GPT-6 模型展现出内在的蛋白质设计能力科学2026年11月24日",
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
           "thumbnail": "",
@@ -464,11 +477,11 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-11-24T05:00:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-002",
-          "title": "���助 Astra 寻找遥远的行星科学2026年11月24日",
+          "id": "openai-003",
+          "title": "借助 Astra 寻找遥远的行星科学2026年11月24日",
           "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
           "thumbnail": "",
           "summary": "科学2026年11月24日",
@@ -477,10 +490,10 @@
             "AI"
           ],
           "publishedAt": "2026-11-24T03:00:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-003",
+          "id": "openai-004",
           "title": "OpenAI 与思科推出 Shirudo安全防护2026年11月23日",
           "url": "https://openai.com/index/introducing-shirudo/",
           "thumbnail": "",
@@ -490,10 +503,10 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-11-23T21:20:00.000Z",
-          "publishedAtRelative": "6天前"
+          "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-004",
+          "id": "openai-005",
           "title": "困惑度与智能研究2026年11月22日",
           "url": "https://openai.com/index/perplexity-and-intelligence/",
           "thumbnail": "",
@@ -506,7 +519,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-005",
+          "id": "openai-006",
           "title": "MedChemBench：评测 AI 的药物化学能力研究2026年11月20日",
           "url": "https://openai.com/index/introducing-medchembench/",
           "thumbnail": "",
@@ -518,7 +531,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-006",
+          "id": "openai-007",
           "title": "OpenAI 的性能工厂如何让 ChatGPT 保持快速响应工程2026年11月19日",
           "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
           "thumbnail": "",
@@ -531,24 +544,11 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-007",
+          "id": "openai-008",
           "title": "Research acceleration: The jagged frontier研究2026年11月18日",
           "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
           "thumbnail": "",
           "summary": "研究2026年11月18日",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-18T08:00:00.000Z",
-          "publishedAtRelative": "0个月前"
-        },
-        {
-          "id": "openai-008",
-          "title": "深入了解 Codex 沙箱工程2026年11月18日",
-          "url": "https://openai.com/index/inside-the-codex-sandbox/",
-          "thumbnail": "",
-          "summary": "工程2026年11月18日",
           "tags": [
             "设计",
             "AI"
@@ -578,7 +578,7 @@
           "tags": [
             "ChatGPT"
           ],
-          "publishedAt": "2026-11-29T22:25:34.200Z",
+          "publishedAt": "2026-12-01T06:21:55.381Z",
           "publishedAtRelative": ""
         }
       ]
@@ -587,7 +587,7 @@
       "source": "metaai",
       "sourceName": "Meta AI",
       "sourceUrl": "https://ai.meta.com/",
-      "updatedAt": "2026-11-29T22:25:36.476Z",
+      "updatedAt": "2026-12-01T06:21:57.570Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -595,142 +595,15 @@
       "source": "googleai",
       "sourceName": "Google AI",
       "sourceUrl": "https://ai.google/products/",
-      "updatedAt": "2026-11-29T22:25:39.300Z",
+      "updatedAt": "2026-12-01T06:21:59.735Z",
       "updatedAtRelative": "刚刚",
-      "items": [
-        {
-          "id": "googleai-001",
-          "title": "Build a physics-driven neon chain reaction",
-          "url": "https://ai.google.com/prompts/neon-2/",
-          "thumbnail": "",
-          "summary": "Build a physics-driven neon chain reaction",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-002",
-          "title": "Build a 3D voxel world from natural language",
-          "url": "https://ai.google.com/prompts/build-a-3d-voxel-world-from-natural-language/",
-          "thumbnail": "",
-          "summary": "Build a 3D voxel world from natural language",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-003",
-          "title": "Turn a spreadsheet into a living pixel-art canvas",
-          "url": "https://ai.google.com/prompts/turn-a-spreadsheet-into-a-living-pixel-art-canvas/",
-          "thumbnail": "",
-          "summary": "Turn a spreadsheet into a living pixel-art canvas",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-004",
-          "title": "Build a polished storefront website in a single shot",
-          "url": "https://ai.google.com/prompts/build-a-polished-storefront-website-in-a-single-shot/",
-          "thumbnail": "",
-          "summary": "Build a polished storefront website in a single shot",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-005",
-          "title": "Create a 3D model from a single image",
-          "url": "https://ai.google.com/prompts/create-a-3d-model-from-a-single-image/",
-          "thumbnail": "",
-          "summary": "Create a 3D model from a single image",
-          "tags": [
-            "生成式"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-006",
-          "title": "Turn photos of your desk into a 3D racing game",
-          "url": "https://ai.google.com/prompts/desk-racer/",
-          "thumbnail": "",
-          "summary": "Turn photos of your desk into a 3D racing game",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-007",
-          "title": "Simulate fur with real time interaction and rendering",
-          "url": "https://ai.google.com/prompts/simulate-fur/",
-          "thumbnail": "",
-          "summary": "Simulate fur with real time interaction and rendering",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-008",
-          "title": "Build custom cyberdecks with a hands-free workshop assistant using live camera and voice",
-          "url": "https://ai.google.com/prompts/build-custom-cyberdecks/",
-          "thumbnail": "",
-          "summary": "Build custom cyberdecks with a hands-free workshop assistant using live camera and voice",
-          "tags": [
-            "Copilot"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-009",
-          "title": "Build an app that lets you input a location to query USGS datasets and then visualize the geospatial data in 3D",
-          "url": "https://ai.google.com/prompts/build-an-app-that-lets-you-input-a-location/",
-          "thumbnail": "",
-          "summary": "Build an app that lets you input a location to query USGS datasets and then visualize the geospatial data in 3D",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "googleai-010",
-          "title": "Create a playable 3D game with Google Antigravity",
-          "url": "https://ai.google.com/prompts/create-a-playable-3d-game-with-google-antigravity-38/",
-          "thumbnail": "",
-          "summary": "Create a playable 3D game with Google Antigravity",
-          "tags": [
-            "生成式"
-          ],
-          "publishedAt": "2026-11-29T22:25:39.300Z",
-          "publishedAtRelative": ""
-        }
-      ]
+      "items": []
     },
     {
       "source": "github",
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/",
-      "updatedAt": "2026-11-29T22:25:41.404Z",
+      "updatedAt": "2026-12-01T06:22:01.824Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -738,11 +611,24 @@
       "source": "aws",
       "sourceName": "AWS",
       "sourceUrl": "https://aws.amazon.com/cn/machine-learning/",
-      "updatedAt": "2026-11-29T22:25:43.751Z",
+      "updatedAt": "2026-12-01T06:22:04.150Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "aws-001",
+          "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+          "thumbnail": "",
+          "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+          "tags": [
+            "AI",
+            "工具"
+          ],
+          "publishedAt": "2026-11-30T18:55:54.000Z",
+          "publishedAtRelative": "11小时前"
+        },
+        {
+          "id": "aws-002",
           "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
           "thumbnail": "",
@@ -751,10 +637,10 @@
             "Claude"
           ],
           "publishedAt": "2026-11-24T05:01:14.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-002",
+          "id": "aws-003",
           "title": "Meta ads is now available in AWS Quick",
           "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
           "thumbnail": "",
@@ -767,7 +653,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-003",
+          "id": "aws-004",
           "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
           "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
           "thumbnail": "",
@@ -779,7 +665,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-004",
+          "id": "aws-005",
           "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
           "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
           "thumbnail": "",
@@ -791,7 +677,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-005",
+          "id": "aws-006",
           "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/",
           "thumbnail": "",
@@ -803,7 +689,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-006",
+          "id": "aws-007",
           "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
           "thumbnail": "",
@@ -815,7 +701,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-007",
+          "id": "aws-008",
           "title": "How Standard Bank Group automates AI risk assessment for generative AI",
           "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
           "thumbnail": "",
@@ -828,7 +714,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-008",
+          "id": "aws-009",
           "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
           "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
           "thumbnail": "",
@@ -841,7 +727,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "aws-009",
+          "id": "aws-010",
           "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/",
           "thumbnail": "",
@@ -851,18 +737,6 @@
           ],
           "publishedAt": "2026-11-20T18:24:06.000Z",
           "publishedAtRelative": "0个月前"
-        },
-        {
-          "id": "aws-010",
-          "title": "Amazon SageMaker Inference: 2026 launches in review, part 2",
-          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/",
-          "thumbnail": "",
-          "summary": "This second installment reviews 13 more Amazon SageMaker AI inference launches from 2026, spanning configuration recommendations, fitting more models onto each GPU, serving models too large for one instance, cross-Region routing, and post-launch tuning, bringing the year’s total to 26.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-11-20T00:34:07.000Z",
-          "publishedAtRelative": "0个月前"
         }
       ]
     },
@@ -870,7 +744,7 @@
       "source": "adobe",
       "sourceName": "Adobe",
       "sourceUrl": "https://www.adobe.com",
-      "updatedAt": "2026-11-29T22:25:45.946Z",
+      "updatedAt": "2026-12-01T06:22:06.234Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -878,20 +752,20 @@
       "source": "mapbox",
       "sourceName": "Mapbox Maps",
       "sourceUrl": "https://www.mapbox.com/maps",
-      "updatedAt": "2026-11-29T22:25:48.182Z",
+      "updatedAt": "2026-12-01T06:22:08.564Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "mapbox-001",
           "title": "Mapbox Blog",
-          "url": "https://www.mapbox.com/blog/introducing-the-mapbox-plugin-for-chatgpt",
+          "url": "https://www.mapbox.com/blog/introducing-mapbox-strata",
           "thumbnail": "",
           "summary": "Stay informed with insightful content on how Mapbox solutions are revolutionizing industries.",
           "tags": [
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:48.182Z",
+          "publishedAt": "2026-12-01T06:22:08.564Z",
           "publishedAtRelative": ""
         },
         {
@@ -904,7 +778,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-29T22:25:48.182Z",
+          "publishedAt": "2026-12-01T06:22:08.564Z",
           "publishedAtRelative": ""
         }
       ]
