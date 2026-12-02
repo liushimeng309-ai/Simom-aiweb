@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "sites": [
     {
       "source": "material",
       "sourceName": "Material Design",
       "sourceUrl": "https://m3.material.io/",
-      "updatedAt": "2026-12-01T06:21:43.737Z",
+      "updatedAt": "2026-12-02T13:27:35.508Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -13,7 +13,7 @@
       "source": "microsoft",
       "sourceName": "Microsoft Design",
       "sourceUrl": "https://microsoft.design/",
-      "updatedAt": "2026-12-01T06:21:45.884Z",
+      "updatedAt": "2026-12-02T13:27:37.689Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -25,7 +25,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -38,7 +38,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -50,7 +50,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -63,7 +63,7 @@
             "AI",
             "生成式"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -75,7 +75,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -88,7 +88,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -100,7 +100,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -112,7 +112,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -124,7 +124,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.689Z",
           "publishedAtRelative": ""
         },
         {
@@ -137,7 +137,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:45.884Z",
+          "publishedAt": "2026-12-02T13:27:37.690Z",
           "publishedAtRelative": ""
         }
       ]
@@ -146,11 +146,23 @@
       "source": "google",
       "sourceName": "Google Design",
       "sourceUrl": "https://design.google/",
-      "updatedAt": "2026-12-01T06:21:48.032Z",
+      "updatedAt": "2026-12-02T13:27:39.987Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "google-001",
+          "title": "Google in the AI era",
+          "url": "https://design.google/library/google-ai-era-visual-identity",
+          "thumbnail": "",
+          "summary": "0 results",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:39.987Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "google-002",
           "title": "The Next Interface",
           "url": "https://design.google/library/the-next-interface-gemini",
           "thumbnail": "",
@@ -159,20 +171,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:48.032Z",
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "google-002",
-          "title": "Bringing Emoji into the Next Era of Expression",
-          "url": "https://design.google/library/noto-3d-emoji-design",
-          "thumbnail": "",
-          "summary": "0 results",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-12-01T06:21:48.032Z",
+          "publishedAt": "2026-12-02T13:27:39.987Z",
           "publishedAtRelative": ""
         }
       ]
@@ -181,7 +180,7 @@
       "source": "figma",
       "sourceName": "Figma",
       "sourceUrl": "https://www.figma.com",
-      "updatedAt": "2026-12-01T06:21:50.816Z",
+      "updatedAt": "2026-12-02T13:27:42.838Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -194,7 +193,7 @@
             "AI",
             "设计系统"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -206,7 +205,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -219,7 +218,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -232,7 +231,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -245,7 +244,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -258,7 +257,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -271,7 +270,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -284,7 +283,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -297,7 +296,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         },
         {
@@ -310,7 +309,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:21:50.816Z",
+          "publishedAt": "2026-12-02T13:27:42.838Z",
           "publishedAtRelative": ""
         }
       ]
@@ -319,7 +318,7 @@
       "source": "anthropic",
       "sourceName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com",
-      "updatedAt": "2026-12-01T06:21:52.999Z",
+      "updatedAt": "2026-12-02T13:27:45.047Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -418,7 +417,7 @@
           "tags": [
             "Claude"
           ],
-          "publishedAt": "2026-12-01T06:21:52.999Z",
+          "publishedAt": "2026-12-02T13:27:45.047Z",
           "publishedAtRelative": ""
         },
         {
@@ -430,7 +429,7 @@
           "tags": [
             "Claude"
           ],
-          "publishedAt": "2026-12-01T06:21:52.999Z",
+          "publishedAt": "2026-12-02T13:27:45.047Z",
           "publishedAtRelative": ""
         },
         {
@@ -442,7 +441,7 @@
           "tags": [
             "Claude"
           ],
-          "publishedAt": "2026-12-01T06:21:52.999Z",
+          "publishedAt": "2026-12-02T13:27:45.047Z",
           "publishedAtRelative": ""
         }
       ]
@@ -451,11 +450,24 @@
       "source": "openai",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/zh-Hans-CN/",
-      "updatedAt": "2026-12-01T06:21:55.381Z",
+      "updatedAt": "2026-12-02T13:27:47.456Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "openai-001",
+          "title": "OpenAI 与 AWS 在 re:Invent 大会上扩大合作公司2026年12月1日",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "thumbnail": "",
+          "summary": "公司2026年12月1日",
+          "tags": [
+            "AI",
+            "ChatGPT"
+          ],
+          "publishedAt": "2026-12-01T16:30:00.000Z",
+          "publishedAtRelative": "20小时前"
+        },
+        {
+          "id": "openai-002",
           "title": "人类必须始终掌握未来公司2026年11月30日",
           "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
           "thumbnail": "",
@@ -465,10 +477,10 @@
             "AI"
           ],
           "publishedAt": "2026-11-29T16:00:00.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
-          "id": "openai-002",
+          "id": "openai-003",
           "title": "GPT-6 模型展现出内在的蛋白质设计能力科学2026年11月24日",
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
           "thumbnail": "",
@@ -480,7 +492,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-003",
+          "id": "openai-004",
           "title": "借助 Astra 寻找遥远的行星科学2026年11月24日",
           "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
           "thumbnail": "",
@@ -493,7 +505,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-004",
+          "id": "openai-005",
           "title": "OpenAI 与思科推出 Shirudo安全防护2026年11月23日",
           "url": "https://openai.com/index/introducing-shirudo/",
           "thumbnail": "",
@@ -506,7 +518,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-005",
+          "id": "openai-006",
           "title": "困惑度与智能研究2026年11月22日",
           "url": "https://openai.com/index/perplexity-and-intelligence/",
           "thumbnail": "",
@@ -519,7 +531,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-006",
+          "id": "openai-007",
           "title": "MedChemBench：评测 AI 的药物化学能力研究2026年11月20日",
           "url": "https://openai.com/index/introducing-medchembench/",
           "thumbnail": "",
@@ -531,7 +543,7 @@
           "publishedAtRelative": "0个月前"
         },
         {
-          "id": "openai-007",
+          "id": "openai-008",
           "title": "OpenAI 的性能工厂如何让 ChatGPT 保持快速响应工程2026年11月19日",
           "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
           "thumbnail": "",
@@ -541,19 +553,6 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-11-19T08:00:00.000Z",
-          "publishedAtRelative": "0个月前"
-        },
-        {
-          "id": "openai-008",
-          "title": "Research acceleration: The jagged frontier研究2026年11月18日",
-          "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-          "thumbnail": "",
-          "summary": "研究2026年11月18日",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-11-18T08:00:00.000Z",
           "publishedAtRelative": "0个月前"
         },
         {
@@ -578,7 +577,7 @@
           "tags": [
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-01T06:21:55.381Z",
+          "publishedAt": "2026-12-02T13:27:47.456Z",
           "publishedAtRelative": ""
         }
       ]
@@ -587,7 +586,7 @@
       "source": "metaai",
       "sourceName": "Meta AI",
       "sourceUrl": "https://ai.meta.com/",
-      "updatedAt": "2026-12-01T06:21:57.570Z",
+      "updatedAt": "2026-12-02T13:27:49.675Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -595,15 +594,142 @@
       "source": "googleai",
       "sourceName": "Google AI",
       "sourceUrl": "https://ai.google/products/",
-      "updatedAt": "2026-12-01T06:21:59.735Z",
+      "updatedAt": "2026-12-02T13:27:52.399Z",
       "updatedAtRelative": "刚刚",
-      "items": []
+      "items": [
+        {
+          "id": "googleai-001",
+          "title": "Build a physics-driven neon chain reaction",
+          "url": "https://ai.google.com/prompts/neon-2/",
+          "thumbnail": "",
+          "summary": "Build a physics-driven neon chain reaction",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-002",
+          "title": "Build a 3D voxel world from natural language",
+          "url": "https://ai.google.com/prompts/build-a-3d-voxel-world-from-natural-language/",
+          "thumbnail": "",
+          "summary": "Build a 3D voxel world from natural language",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-003",
+          "title": "Turn a spreadsheet into a living pixel-art canvas",
+          "url": "https://ai.google.com/prompts/turn-a-spreadsheet-into-a-living-pixel-art-canvas/",
+          "thumbnail": "",
+          "summary": "Turn a spreadsheet into a living pixel-art canvas",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-004",
+          "title": "Build a polished storefront website in a single shot",
+          "url": "https://ai.google.com/prompts/build-a-polished-storefront-website-in-a-single-shot/",
+          "thumbnail": "",
+          "summary": "Build a polished storefront website in a single shot",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-005",
+          "title": "Create a 3D model from a single image",
+          "url": "https://ai.google.com/prompts/create-a-3d-model-from-a-single-image/",
+          "thumbnail": "",
+          "summary": "Create a 3D model from a single image",
+          "tags": [
+            "生成式"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-006",
+          "title": "Turn photos of your desk into a 3D racing game",
+          "url": "https://ai.google.com/prompts/desk-racer/",
+          "thumbnail": "",
+          "summary": "Turn photos of your desk into a 3D racing game",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-007",
+          "title": "Simulate fur with real time interaction and rendering",
+          "url": "https://ai.google.com/prompts/simulate-fur/",
+          "thumbnail": "",
+          "summary": "Simulate fur with real time interaction and rendering",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-008",
+          "title": "Build custom cyberdecks with a hands-free workshop assistant using live camera and voice",
+          "url": "https://ai.google.com/prompts/build-custom-cyberdecks/",
+          "thumbnail": "",
+          "summary": "Build custom cyberdecks with a hands-free workshop assistant using live camera and voice",
+          "tags": [
+            "Copilot"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-009",
+          "title": "Build an app that lets you input a location to query USGS datasets and then visualize the geospatial data in 3D",
+          "url": "https://ai.google.com/prompts/build-an-app-that-lets-you-input-a-location/",
+          "thumbnail": "",
+          "summary": "Build an app that lets you input a location to query USGS datasets and then visualize the geospatial data in 3D",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "googleai-010",
+          "title": "Create a playable 3D game with Google Antigravity",
+          "url": "https://ai.google.com/prompts/create-a-playable-3d-game-with-google-antigravity-38/",
+          "thumbnail": "",
+          "summary": "Create a playable 3D game with Google Antigravity",
+          "tags": [
+            "生成式"
+          ],
+          "publishedAt": "2026-12-02T13:27:52.399Z",
+          "publishedAtRelative": ""
+        }
+      ]
     },
     {
       "source": "github",
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/",
-      "updatedAt": "2026-12-01T06:22:01.824Z",
+      "updatedAt": "2026-12-02T13:27:54.846Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -611,7 +737,7 @@
       "source": "aws",
       "sourceName": "AWS",
       "sourceUrl": "https://aws.amazon.com/cn/machine-learning/",
-      "updatedAt": "2026-12-01T06:22:04.150Z",
+      "updatedAt": "2026-12-02T13:27:57.307Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -625,7 +751,7 @@
             "工具"
           ],
           "publishedAt": "2026-11-30T18:55:54.000Z",
-          "publishedAtRelative": "11小时前"
+          "publishedAtRelative": "1天前"
         },
         {
           "id": "aws-002",
@@ -744,7 +870,7 @@
       "source": "adobe",
       "sourceName": "Adobe",
       "sourceUrl": "https://www.adobe.com",
-      "updatedAt": "2026-12-01T06:22:06.234Z",
+      "updatedAt": "2026-12-02T13:27:59.513Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -752,7 +878,7 @@
       "source": "mapbox",
       "sourceName": "Mapbox Maps",
       "sourceUrl": "https://www.mapbox.com/maps",
-      "updatedAt": "2026-12-01T06:22:08.564Z",
+      "updatedAt": "2026-12-02T13:28:01.849Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -765,7 +891,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:22:08.564Z",
+          "publishedAt": "2026-12-02T13:28:01.849Z",
           "publishedAtRelative": ""
         },
         {
@@ -778,7 +904,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-01T06:22:08.564Z",
+          "publishedAt": "2026-12-02T13:28:01.849Z",
           "publishedAtRelative": ""
         }
       ]
