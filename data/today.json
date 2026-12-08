@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sites": [
     {
       "source": "material",
       "sourceName": "Material Design",
       "sourceUrl": "https://m3.material.io/",
-      "updatedAt": "2026-12-06T22:35:10.540Z",
+      "updatedAt": "2026-12-08T04:45:36.582Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -13,7 +13,7 @@
       "source": "microsoft",
       "sourceName": "Microsoft Design",
       "sourceUrl": "https://microsoft.design/",
-      "updatedAt": "2026-12-06T22:35:12.904Z",
+      "updatedAt": "2026-12-08T04:45:38.854Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -26,7 +26,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -39,7 +39,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -51,7 +51,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -64,7 +64,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -76,7 +76,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -89,7 +89,7 @@
             "AI",
             "生成式"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -101,7 +101,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -114,7 +114,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -126,7 +126,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         },
         {
@@ -138,7 +138,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:12.904Z",
+          "publishedAt": "2026-12-08T04:45:38.854Z",
           "publishedAtRelative": ""
         }
       ]
@@ -147,7 +147,7 @@
       "source": "google",
       "sourceName": "Google Design",
       "sourceUrl": "https://design.google/",
-      "updatedAt": "2026-12-06T22:35:15.117Z",
+      "updatedAt": "2026-12-08T04:45:41.061Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -159,7 +159,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:15.117Z",
+          "publishedAt": "2026-12-08T04:45:41.061Z",
           "publishedAtRelative": ""
         },
         {
@@ -172,7 +172,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:15.117Z",
+          "publishedAt": "2026-12-08T04:45:41.061Z",
           "publishedAtRelative": ""
         }
       ]
@@ -181,7 +181,7 @@
       "source": "figma",
       "sourceName": "Figma",
       "sourceUrl": "https://www.figma.com",
-      "updatedAt": "2026-12-06T22:35:17.676Z",
+      "updatedAt": "2026-12-08T04:45:43.644Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -194,7 +194,7 @@
             "AI",
             "设计系统"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -206,7 +206,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -219,7 +219,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -232,7 +232,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -245,7 +245,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -258,7 +258,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -271,7 +271,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -284,7 +284,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -297,7 +297,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         },
         {
@@ -310,7 +310,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:17.676Z",
+          "publishedAt": "2026-12-08T04:45:43.644Z",
           "publishedAtRelative": ""
         }
       ]
@@ -319,7 +319,7 @@
       "source": "anthropic",
       "sourceName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com",
-      "updatedAt": "2026-12-06T22:35:20.078Z",
+      "updatedAt": "2026-12-08T04:45:45.827Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -334,7 +334,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-04T16:00:00.000Z",
-          "publishedAtRelative": "2天前"
+          "publishedAtRelative": "3天前"
         },
         {
           "id": "anthropic-002",
@@ -347,7 +347,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-03T16:00:00.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
           "id": "anthropic-003",
@@ -422,7 +422,7 @@
             "Claude",
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-06T22:35:20.078Z",
+          "publishedAt": "2026-12-08T04:45:45.827Z",
           "publishedAtRelative": ""
         },
         {
@@ -436,7 +436,7 @@
             "Claude",
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-06T22:35:20.078Z",
+          "publishedAt": "2026-12-08T04:45:45.827Z",
           "publishedAtRelative": ""
         },
         {
@@ -450,7 +450,7 @@
             "Claude",
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-06T22:35:20.078Z",
+          "publishedAt": "2026-12-08T04:45:45.827Z",
           "publishedAtRelative": ""
         }
       ]
@@ -459,12 +459,12 @@
       "source": "openai",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/zh-Hans-CN/",
-      "updatedAt": "2026-12-06T22:35:22.488Z",
+      "updatedAt": "2026-12-08T04:45:48.231Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "openai-001",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography安全防护2026年12月5日",
+          "title": "OpenAI 和 Anthropic 关于密码学近期进展的联合声明安全防护2026年12月5日",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
           "thumbnail": "",
           "summary": "安全防护2026年12月5日",
@@ -474,7 +474,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-05T01:00:00.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "3天前"
         },
         {
           "id": "openai-002",
@@ -487,7 +487,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-03T12:00:00.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
           "id": "openai-003",
@@ -500,7 +500,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-02T20:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "openai-004",
@@ -513,7 +513,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-02T08:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "openai-005",
@@ -525,7 +525,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-02T00:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "6天前"
         },
         {
           "id": "openai-006",
@@ -538,7 +538,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-01T17:05:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         },
         {
           "id": "openai-007",
@@ -551,7 +551,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-01T16:30:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         },
         {
           "id": "openai-008",
@@ -587,7 +587,7 @@
           "tags": [
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-06T22:35:22.488Z",
+          "publishedAt": "2026-12-08T04:45:48.232Z",
           "publishedAtRelative": ""
         }
       ]
@@ -596,7 +596,7 @@
       "source": "metaai",
       "sourceName": "Meta AI",
       "sourceUrl": "https://ai.meta.com/",
-      "updatedAt": "2026-12-06T22:35:24.697Z",
+      "updatedAt": "2026-12-08T04:45:50.512Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -604,7 +604,7 @@
       "source": "googleai",
       "sourceName": "Google AI",
       "sourceUrl": "https://ai.google/products/",
-      "updatedAt": "2026-12-06T22:35:27.261Z",
+      "updatedAt": "2026-12-08T04:45:53.546Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -616,7 +616,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -629,7 +629,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -642,7 +642,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -655,7 +655,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -667,7 +667,7 @@
           "tags": [
             "生成式"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -680,7 +680,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -693,7 +693,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -705,7 +705,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -718,7 +718,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         },
         {
@@ -730,7 +730,7 @@
           "tags": [
             "生成式"
           ],
-          "publishedAt": "2026-12-06T22:35:27.261Z",
+          "publishedAt": "2026-12-08T04:45:53.546Z",
           "publishedAtRelative": ""
         }
       ]
@@ -739,7 +739,7 @@
       "source": "github",
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/",
-      "updatedAt": "2026-12-06T22:35:29.398Z",
+      "updatedAt": "2026-12-08T04:45:55.974Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -747,132 +747,133 @@
       "source": "aws",
       "sourceName": "AWS",
       "sourceUrl": "https://aws.amazon.com/cn/machine-learning/",
-      "updatedAt": "2026-12-06T22:35:31.785Z",
+      "updatedAt": "2026-12-08T04:46:00.037Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "aws-001",
-          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+          "title": "Artificial Intelligence",
+          "url": "https://aws.amazon.com/#aws-page-content-main",
           "thumbnail": "",
-          "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+          "summary": "Artificial Intelligence",
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-04T15:47:36.000Z",
-          "publishedAtRelative": "2天前"
+          "publishedAt": "2026-12-07T21:20:42.000Z",
+          "publishedAtRelative": "7小时前"
         },
         {
           "id": "aws-002",
-          "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-          "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+          "title": "Artificial Intelligence",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
           "thumbnail": "",
-          "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+          "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
           "tags": [
-            "AI",
-            "工具"
+            "AI"
           ],
-          "publishedAt": "2026-11-30T18:55:54.000Z",
-          "publishedAtRelative": "6天前"
+          "publishedAt": "2026-12-07T21:20:42.000Z",
+          "publishedAtRelative": "7小时前"
         },
         {
           "id": "aws-003",
-          "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+          "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+          "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
           "thumbnail": "",
-          "summary": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic’s Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
+          "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
           "tags": [
-            "Claude"
+            "设计",
+            "AI"
           ],
-          "publishedAt": "2026-11-24T05:01:14.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T17:08:31.000Z",
+          "publishedAtRelative": "11小时前"
         },
         {
           "id": "aws-004",
-          "title": "Meta ads is now available in AWS Quick",
-          "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
+          "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+          "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
           "thumbnail": "",
-          "summary": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards, documents, slide decks, and automated workflows.",
+          "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
           "tags": [
-            "AI",
-            "生成式"
+            "AI"
           ],
-          "publishedAt": "2026-11-22T01:59:13.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T16:54:18.000Z",
+          "publishedAtRelative": "11小时前"
         },
         {
           "id": "aws-005",
-          "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-          "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+          "title": "How Commonwealth Bank of Australia built agentic data lineage",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
           "thumbnail": "",
-          "summary": "AWS Quick is the AI workspace built only for work. Today we’re releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
+          "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank’s data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
           "tags": [
-            "AI"
+            "AI",
+            "生成式"
           ],
-          "publishedAt": "2026-11-21T01:06:42.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T16:45:13.000Z",
+          "publishedAtRelative": "12小时前"
         },
         {
           "id": "aws-006",
-          "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-          "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
+          "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
           "thumbnail": "",
-          "summary": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which evaluates and sets up the cache from your coding agent.",
+          "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
           "tags": [
-            "工具"
+            "AI"
           ],
-          "publishedAt": "2026-11-21T00:14:26.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T16:25:10.000Z",
+          "publishedAtRelative": "12小时前"
         },
         {
           "id": "aws-007",
-          "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/",
+          "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
           "thumbnail": "",
-          "summary": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running on Slurm cluster nodes. This post explains how the extensions work and follows a platform team through a quarter of running a shared Slurm cluster with them.",
+          "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.",
           "tags": [
+            "设计",
             "AI"
           ],
-          "publishedAt": "2026-11-20T23:07:03.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T16:24:34.000Z",
+          "publishedAtRelative": "12小时前"
         },
         {
           "id": "aws-008",
-          "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
+          "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+          "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
           "thumbnail": "",
-          "summary": "Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or across Regions. It picks the best cluster, fails over automatically, and authenticates every request with SigV4 and IAM over AWS PrivateLink.",
+          "summary": "If you have built agents in Microsoft Copilot, that investment doesn’t have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.",
           "tags": [
-            "AI"
+            "工具",
+            "Copilot"
           ],
-          "publishedAt": "2026-11-20T22:35:24.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T16:24:27.000Z",
+          "publishedAtRelative": "12小时前"
         },
         {
           "id": "aws-009",
-          "title": "How Standard Bank Group automates AI risk assessment for generative AI",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+          "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
           "thumbnail": "",
-          "summary": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.",
+          "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
           "tags": [
             "AI",
-            "生成式"
+            "工具"
           ],
-          "publishedAt": "2026-11-20T20:37:31.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T16:22:10.000Z",
+          "publishedAtRelative": "12小时前"
         },
         {
           "id": "aws-010",
-          "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-          "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
+          "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+          "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
           "thumbnail": "",
-          "summary": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value, with no model training required.",
+          "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
           "tags": [
-            "AI",
-            "生成式"
+            "AI"
           ],
-          "publishedAt": "2026-11-20T20:22:00.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAt": "2026-12-07T16:20:50.000Z",
+          "publishedAtRelative": "12小时前"
         }
       ]
     },
@@ -880,7 +881,7 @@
       "source": "adobe",
       "sourceName": "Adobe",
       "sourceUrl": "https://www.adobe.com",
-      "updatedAt": "2026-12-06T22:35:33.942Z",
+      "updatedAt": "2026-12-08T04:46:02.397Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -888,7 +889,7 @@
       "source": "mapbox",
       "sourceName": "Mapbox Maps",
       "sourceUrl": "https://www.mapbox.com/maps",
-      "updatedAt": "2026-12-06T22:35:36.152Z",
+      "updatedAt": "2026-12-08T04:46:04.855Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -901,7 +902,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:36.152Z",
+          "publishedAt": "2026-12-08T04:46:04.855Z",
           "publishedAtRelative": ""
         },
         {
@@ -914,7 +915,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T22:35:36.152Z",
+          "publishedAt": "2026-12-08T04:46:04.855Z",
           "publishedAtRelative": ""
         }
       ]
