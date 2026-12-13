@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sites": [
     {
       "source": "material",
       "sourceName": "Material Design",
       "sourceUrl": "https://m3.material.io/",
-      "updatedAt": "2026-12-12T07:58:40.958Z",
+      "updatedAt": "2026-12-13T06:10:23.165Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -13,7 +13,7 @@
       "source": "microsoft",
       "sourceName": "Microsoft Design",
       "sourceUrl": "https://microsoft.design/",
-      "updatedAt": "2026-12-12T07:58:43.147Z",
+      "updatedAt": "2026-12-13T06:10:25.428Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -26,7 +26,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -38,7 +38,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -51,7 +51,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -63,7 +63,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -76,7 +76,7 @@
             "AI",
             "生成式"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -88,7 +88,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -101,7 +101,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -113,7 +113,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -126,7 +126,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         },
         {
@@ -139,7 +139,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:43.148Z",
+          "publishedAt": "2026-12-13T06:10:25.428Z",
           "publishedAtRelative": ""
         }
       ]
@@ -148,7 +148,7 @@
       "source": "google",
       "sourceName": "Google Design",
       "sourceUrl": "https://design.google/",
-      "updatedAt": "2026-12-12T07:58:45.325Z",
+      "updatedAt": "2026-12-13T06:10:27.735Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -160,7 +160,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:45.325Z",
+          "publishedAt": "2026-12-13T06:10:27.735Z",
           "publishedAtRelative": ""
         },
         {
@@ -173,7 +173,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:45.325Z",
+          "publishedAt": "2026-12-13T06:10:27.735Z",
           "publishedAtRelative": ""
         }
       ]
@@ -182,7 +182,7 @@
       "source": "figma",
       "sourceName": "Figma",
       "sourceUrl": "https://www.figma.com",
-      "updatedAt": "2026-12-12T07:58:47.904Z",
+      "updatedAt": "2026-12-13T06:10:30.661Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -195,7 +195,7 @@
             "AI",
             "设计系统"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -207,7 +207,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -220,7 +220,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -233,7 +233,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -246,7 +246,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -259,7 +259,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -272,7 +272,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -285,7 +285,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -298,7 +298,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         },
         {
@@ -311,7 +311,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:47.904Z",
+          "publishedAt": "2026-12-13T06:10:30.661Z",
           "publishedAtRelative": ""
         }
       ]
@@ -320,7 +320,7 @@
       "source": "anthropic",
       "sourceName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com",
-      "updatedAt": "2026-12-12T07:58:50.077Z",
+      "updatedAt": "2026-12-13T06:10:32.845Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -423,7 +423,7 @@
             "Claude",
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-12T07:58:50.077Z",
+          "publishedAt": "2026-12-13T06:10:32.845Z",
           "publishedAtRelative": ""
         },
         {
@@ -435,7 +435,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:50.077Z",
+          "publishedAt": "2026-12-13T06:10:32.845Z",
           "publishedAtRelative": ""
         },
         {
@@ -447,7 +447,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:50.077Z",
+          "publishedAt": "2026-12-13T06:10:32.845Z",
           "publishedAtRelative": ""
         }
       ]
@@ -456,7 +456,7 @@
       "source": "openai",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/zh-Hans-CN/",
-      "updatedAt": "2026-12-12T07:58:52.445Z",
+      "updatedAt": "2026-12-13T06:10:35.228Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -469,7 +469,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-11T19:00:00.000Z",
-          "publishedAtRelative": "12小时前"
+          "publishedAtRelative": "1天前"
         },
         {
           "id": "openai-002",
@@ -481,7 +481,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-10T08:00:00.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "openai-003",
@@ -493,7 +493,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-09T18:00:00.000Z",
-          "publishedAtRelative": "2天前"
+          "publishedAtRelative": "3天前"
         },
         {
           "id": "openai-004",
@@ -506,7 +506,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-09T16:00:00.000Z",
-          "publishedAtRelative": "2天前"
+          "publishedAtRelative": "3天前"
         },
         {
           "id": "openai-005",
@@ -518,7 +518,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-09T09:00:00.000Z",
-          "publishedAtRelative": "2天前"
+          "publishedAtRelative": "3天前"
         },
         {
           "id": "openai-006",
@@ -531,7 +531,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-08T18:00:00.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
           "id": "openai-007",
@@ -544,7 +544,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-07T21:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "openai-008",
@@ -569,7 +569,7 @@
           "tags": [
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-12T07:58:52.445Z",
+          "publishedAt": "2026-12-13T06:10:35.228Z",
           "publishedAtRelative": ""
         },
         {
@@ -581,7 +581,7 @@
           "tags": [
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-12T07:58:52.445Z",
+          "publishedAt": "2026-12-13T06:10:35.228Z",
           "publishedAtRelative": ""
         }
       ]
@@ -590,7 +590,7 @@
       "source": "metaai",
       "sourceName": "Meta AI",
       "sourceUrl": "https://ai.meta.com/",
-      "updatedAt": "2026-12-12T07:58:54.813Z",
+      "updatedAt": "2026-12-13T06:10:37.422Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -598,7 +598,7 @@
       "source": "googleai",
       "sourceName": "Google AI",
       "sourceUrl": "https://ai.google/products/",
-      "updatedAt": "2026-12-12T07:58:57.632Z",
+      "updatedAt": "2026-12-13T06:10:40.421Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -610,7 +610,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -623,7 +623,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -636,7 +636,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -649,7 +649,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -661,7 +661,7 @@
           "tags": [
             "生成式"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -674,7 +674,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -687,7 +687,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -699,7 +699,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -712,7 +712,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         },
         {
@@ -724,7 +724,7 @@
           "tags": [
             "生成式"
           ],
-          "publishedAt": "2026-12-12T07:58:57.632Z",
+          "publishedAt": "2026-12-13T06:10:40.421Z",
           "publishedAtRelative": ""
         }
       ]
@@ -733,7 +733,7 @@
       "source": "github",
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/",
-      "updatedAt": "2026-12-12T07:58:59.695Z",
+      "updatedAt": "2026-12-13T06:10:42.645Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -741,7 +741,7 @@
       "source": "aws",
       "sourceName": "AWS",
       "sourceUrl": "https://aws.amazon.com/cn/machine-learning/",
-      "updatedAt": "2026-12-12T07:59:02.133Z",
+      "updatedAt": "2026-12-13T06:10:44.998Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -754,7 +754,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-11T16:12:47.000Z",
-          "publishedAtRelative": "15小时前"
+          "publishedAtRelative": "1天前"
         },
         {
           "id": "aws-002",
@@ -768,7 +768,7 @@
             "Claude"
           ],
           "publishedAt": "2026-12-11T16:12:47.000Z",
-          "publishedAtRelative": "15小时前"
+          "publishedAtRelative": "1天前"
         },
         {
           "id": "aws-003",
@@ -781,7 +781,7 @@
             "Copilot"
           ],
           "publishedAt": "2026-12-10T22:29:27.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "aws-004",
@@ -793,7 +793,7 @@
             "用户体验"
           ],
           "publishedAt": "2026-12-10T21:29:28.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "aws-005",
@@ -805,7 +805,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-10T20:12:17.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "aws-006",
@@ -818,7 +818,7 @@
             "工具"
           ],
           "publishedAt": "2026-12-10T19:11:01.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "aws-007",
@@ -830,7 +830,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-10T18:52:09.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "aws-008",
@@ -842,7 +842,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-10T17:09:29.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "aws-009",
@@ -854,7 +854,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-10T17:02:23.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
           "id": "aws-010",
@@ -866,7 +866,7 @@
             "Copilot"
           ],
           "publishedAt": "2026-12-10T16:52:43.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         }
       ]
     },
@@ -874,7 +874,7 @@
       "source": "adobe",
       "sourceName": "Adobe",
       "sourceUrl": "https://www.adobe.com",
-      "updatedAt": "2026-12-12T07:59:04.463Z",
+      "updatedAt": "2026-12-13T06:10:47.192Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -882,7 +882,7 @@
       "source": "mapbox",
       "sourceName": "Mapbox Maps",
       "sourceUrl": "https://www.mapbox.com/maps",
-      "updatedAt": "2026-12-12T07:59:06.747Z",
+      "updatedAt": "2026-12-13T06:10:49.495Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -895,7 +895,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:59:06.747Z",
+          "publishedAt": "2026-12-13T06:10:49.495Z",
           "publishedAtRelative": ""
         },
         {
@@ -908,7 +908,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-12T07:59:06.747Z",
+          "publishedAt": "2026-12-13T06:10:49.495Z",
           "publishedAtRelative": ""
         }
       ]
