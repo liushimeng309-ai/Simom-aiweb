@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sites": [
     {
       "source": "material",
       "sourceName": "Material Design",
       "sourceUrl": "https://m3.material.io/",
-      "updatedAt": "2026-12-27T20:18:01.723Z",
+      "updatedAt": "2026-12-29T00:23:33.837Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -13,7 +13,7 @@
       "source": "microsoft",
       "sourceName": "Microsoft Design",
       "sourceUrl": "https://microsoft.design/",
-      "updatedAt": "2026-12-27T20:18:04.106Z",
+      "updatedAt": "2026-12-29T00:23:36.146Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -26,7 +26,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -38,7 +38,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -51,7 +51,7 @@
             "AI",
             "用户体验"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -63,7 +63,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -76,7 +76,7 @@
             "AI",
             "生成式"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -88,7 +88,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -101,7 +101,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -113,7 +113,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -126,7 +126,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         },
         {
@@ -139,7 +139,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:04.106Z",
+          "publishedAt": "2026-12-29T00:23:36.146Z",
           "publishedAtRelative": ""
         }
       ]
@@ -148,7 +148,7 @@
       "source": "google",
       "sourceName": "Google Design",
       "sourceUrl": "https://design.google/",
-      "updatedAt": "2026-12-27T20:18:06.302Z",
+      "updatedAt": "2026-12-29T00:23:38.444Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -160,7 +160,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:06.302Z",
+          "publishedAt": "2026-12-29T00:23:38.444Z",
           "publishedAtRelative": ""
         },
         {
@@ -173,7 +173,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:06.302Z",
+          "publishedAt": "2026-12-29T00:23:38.444Z",
           "publishedAtRelative": ""
         }
       ]
@@ -182,7 +182,7 @@
       "source": "figma",
       "sourceName": "Figma",
       "sourceUrl": "https://www.figma.com",
-      "updatedAt": "2026-12-27T20:18:09.046Z",
+      "updatedAt": "2026-12-29T00:23:41.216Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -195,7 +195,7 @@
             "AI",
             "设计系统"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -207,7 +207,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -220,7 +220,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -233,7 +233,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -246,7 +246,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -259,7 +259,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -272,7 +272,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -285,7 +285,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -298,7 +298,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         },
         {
@@ -311,7 +311,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:09.046Z",
+          "publishedAt": "2026-12-29T00:23:41.216Z",
           "publishedAtRelative": ""
         }
       ]
@@ -320,7 +320,7 @@
       "source": "anthropic",
       "sourceName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com",
-      "updatedAt": "2026-12-27T20:18:11.278Z",
+      "updatedAt": "2026-12-29T00:23:43.512Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -409,7 +409,7 @@
             "Claude",
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-27T20:18:11.278Z",
+          "publishedAt": "2026-12-29T00:23:43.512Z",
           "publishedAtRelative": ""
         },
         {
@@ -422,7 +422,7 @@
             "AI",
             "Claude"
           ],
-          "publishedAt": "2026-12-27T20:18:11.278Z",
+          "publishedAt": "2026-12-29T00:23:43.512Z",
           "publishedAtRelative": ""
         },
         {
@@ -434,7 +434,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:11.278Z",
+          "publishedAt": "2026-12-29T00:23:43.512Z",
           "publishedAtRelative": ""
         },
         {
@@ -446,7 +446,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:11.278Z",
+          "publishedAt": "2026-12-29T00:23:43.512Z",
           "publishedAtRelative": ""
         }
       ]
@@ -455,7 +455,7 @@
       "source": "openai",
       "sourceName": "OpenAI",
       "sourceUrl": "https://openai.com/zh-Hans-CN/",
-      "updatedAt": "2026-12-27T20:18:13.757Z",
+      "updatedAt": "2026-12-29T00:23:46.083Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -469,7 +469,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-23T00:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "6天前"
         },
         {
           "id": "openai-002",
@@ -482,7 +482,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-23T00:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "6天前"
         },
         {
           "id": "openai-003",
@@ -494,7 +494,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-22T19:00:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         },
         {
           "id": "openai-004",
@@ -507,7 +507,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-22T12:00:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         },
         {
           "id": "openai-005",
@@ -520,7 +520,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-21T16:00:00.000Z",
-          "publishedAtRelative": "6天前"
+          "publishedAtRelative": "0个月前"
         },
         {
           "id": "openai-006",
@@ -533,7 +533,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-21T14:00:00.000Z",
-          "publishedAtRelative": "6天前"
+          "publishedAtRelative": "0个月前"
         },
         {
           "id": "openai-007",
@@ -545,7 +545,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-21T00:00:00.000Z",
-          "publishedAtRelative": "6天前"
+          "publishedAtRelative": "0个月前"
         },
         {
           "id": "openai-008",
@@ -557,7 +557,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-20T22:00:00.000Z",
-          "publishedAtRelative": "6天前"
+          "publishedAtRelative": "0个月前"
         },
         {
           "id": "openai-009",
@@ -568,7 +568,7 @@
           "tags": [
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-27T20:18:13.757Z",
+          "publishedAt": "2026-12-29T00:23:46.083Z",
           "publishedAtRelative": ""
         },
         {
@@ -580,7 +580,7 @@
           "tags": [
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-27T20:18:13.757Z",
+          "publishedAt": "2026-12-29T00:23:46.083Z",
           "publishedAtRelative": ""
         }
       ]
@@ -589,7 +589,7 @@
       "source": "metaai",
       "sourceName": "Meta AI",
       "sourceUrl": "https://ai.meta.com/",
-      "updatedAt": "2026-12-27T20:18:16.057Z",
+      "updatedAt": "2026-12-29T00:23:48.392Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -597,7 +597,7 @@
       "source": "googleai",
       "sourceName": "Google AI",
       "sourceUrl": "https://ai.google/products/",
-      "updatedAt": "2026-12-27T20:18:19.199Z",
+      "updatedAt": "2026-12-29T00:23:51.419Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -610,7 +610,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -622,7 +622,7 @@
           "tags": [
             "设计系统"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -634,7 +634,7 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -647,7 +647,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -660,7 +660,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -673,7 +673,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -685,7 +685,7 @@
           "tags": [
             "生成式"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -698,7 +698,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -711,7 +711,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         },
         {
@@ -723,7 +723,7 @@
           "tags": [
             "Copilot"
           ],
-          "publishedAt": "2026-12-27T20:18:19.199Z",
+          "publishedAt": "2026-12-29T00:23:51.419Z",
           "publishedAtRelative": ""
         }
       ]
@@ -732,7 +732,7 @@
       "source": "github",
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/",
-      "updatedAt": "2026-12-27T20:18:21.543Z",
+      "updatedAt": "2026-12-29T00:23:53.743Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -740,7 +740,7 @@
       "source": "aws",
       "sourceName": "AWS",
       "sourceUrl": "https://aws.amazon.com/cn/machine-learning/",
-      "updatedAt": "2026-12-27T20:18:23.990Z",
+      "updatedAt": "2026-12-29T00:23:56.148Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -752,12 +752,52 @@
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-24T01:38:04.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAt": "2026-12-28T18:05:17.000Z",
+          "publishedAtRelative": "6小时前"
         },
         {
           "id": "aws-002",
           "title": "Artificial Intelligence",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+          "thumbnail": "",
+          "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-12-28T18:05:17.000Z",
+          "publishedAtRelative": "6小时前"
+        },
+        {
+          "id": "aws-003",
+          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "thumbnail": "",
+          "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI’s Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+          "tags": [
+            "AI",
+            "工具",
+            "生成式",
+            "ChatGPT"
+          ],
+          "publishedAt": "2026-12-28T17:08:11.000Z",
+          "publishedAtRelative": "7小时前"
+        },
+        {
+          "id": "aws-004",
+          "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+          "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+          "thumbnail": "",
+          "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-28T16:30:45.000Z",
+          "publishedAtRelative": "7小时前"
+        },
+        {
+          "id": "aws-005",
+          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
           "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
           "thumbnail": "",
           "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent’s code.",
@@ -766,10 +806,10 @@
             "工具"
           ],
           "publishedAt": "2026-12-24T01:38:04.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
-          "id": "aws-003",
+          "id": "aws-006",
           "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
           "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
           "thumbnail": "",
@@ -778,10 +818,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-23T23:54:25.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "5天前"
         },
         {
-          "id": "aws-004",
+          "id": "aws-007",
           "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
           "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
           "thumbnail": "",
@@ -790,10 +830,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-23T21:52:19.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "5天前"
         },
         {
-          "id": "aws-005",
+          "id": "aws-008",
           "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
           "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
           "thumbnail": "",
@@ -803,10 +843,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-23T16:21:50.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
-          "id": "aws-006",
+          "id": "aws-009",
           "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
           "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
           "thumbnail": "",
@@ -816,10 +856,10 @@
             "Claude"
           ],
           "publishedAt": "2026-12-22T23:26:22.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "6天前"
         },
         {
-          "id": "aws-007",
+          "id": "aws-010",
           "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
           "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
           "thumbnail": "",
@@ -828,45 +868,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-22T23:03:22.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-008",
-          "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-          "thumbnail": "",
-          "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-12-22T22:45:37.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-009",
-          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
-          "thumbnail": "",
-          "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank’s policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": "2026-12-22T21:40:14.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-010",
-          "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
-          "thumbnail": "",
-          "summary": "Code LLMs do well on languages common in public data and poorly on those that aren’t. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-22T19:42:53.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         }
       ]
     },
@@ -874,7 +876,7 @@
       "source": "adobe",
       "sourceName": "Adobe",
       "sourceUrl": "https://www.adobe.com",
-      "updatedAt": "2026-12-27T20:18:26.236Z",
+      "updatedAt": "2026-12-29T00:23:58.321Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -882,7 +884,7 @@
       "source": "mapbox",
       "sourceName": "Mapbox Maps",
       "sourceUrl": "https://www.mapbox.com/maps",
-      "updatedAt": "2026-12-27T20:18:28.574Z",
+      "updatedAt": "2026-12-29T00:24:00.643Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -895,7 +897,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:28.574Z",
+          "publishedAt": "2026-12-29T00:24:00.643Z",
           "publishedAtRelative": ""
         },
         {
@@ -908,7 +910,7 @@
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-27T20:18:28.574Z",
+          "publishedAt": "2026-12-29T00:24:00.643Z",
           "publishedAtRelative": ""
         }
       ]
